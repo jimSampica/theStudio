@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
+import LessonPic from "/public/static/images/ceramics/kiln.png";
 
 export default function Page() {
     return (
@@ -22,6 +24,11 @@ export default function Page() {
                             How long does a bisque (first firing take)?
                         </li>
                     </ul>
+                </div>
+                <div className="col-md-5 mb-3">
+                    <Link href={LessonPic.src} target="_blank">
+                        <Image src={LessonPic} alt="Kiln notes defining kilns and pyrometric cones, with low-fire temperatures, a cone chart, and a kiln diagram" className="img-fluid rounded" style={{ cursor: "zoom-in" }} />
+                    </Link>
                 </div>
             </div>
         </main>
