@@ -20,10 +20,10 @@ export default function Page() {
                             Share this folder with Mrs. Sampica
                         </li>
                         <li>
-                            Take a photo of your art project.
+                            Take a photo or video of your art project.
                         </li>
-                        <li>Upload your photo to your folder from your camera roll.</li>
-                        <li>Rename your photo to your project name (match the project name in your artist statement).</li>
+                        <li>Upload your photo or video to your folder from your camera roll.</li>
+                        <li>Rename your photo or video to your project name (match the project name in your artist statement).</li>
                         <li><strong>Double check your folder is shared with your teacher and all names are correct!</strong></li>
                     </ol>
 

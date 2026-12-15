@@ -70,6 +70,12 @@ export default function Page() {
           <Link href="/innovators/luminary">Lesson: Luminary</Link>
         </li>
       </ol>
+      <h3 className="h5">Finishing</h3>
+      <ol className="list-style-none">
+        <li>
+          <Link href="/innovators/art-portfolio-creation">Lesson: Art Portfolio Creation</Link>
+        </li>
+      </ol>
     </main>
   );
 }
