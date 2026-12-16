@@ -74,6 +74,9 @@ export default function Page() {
         <li>
           <Link href="/studio-art/wow-3">Lesson: WOW 3</Link>
         </li>
+        <li>
+          <Link href="/studio-art/wow-4">Lesson: WOW 4</Link>
+        </li>
       </ol>
     </main>
   );
